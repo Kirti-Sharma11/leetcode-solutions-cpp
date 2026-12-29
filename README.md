@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0055-jump-game) |
+| [0057-insert-interval](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0057-insert-interval) |
 | [0435-non-overlapping-intervals](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0435-non-overlapping-intervals) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0628-maximum-product-of-three-numbers) |
 | [0731-my-calendar-ii](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0731-my-calendar-ii) |
