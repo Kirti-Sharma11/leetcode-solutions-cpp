@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0435-non-overlapping-intervals) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0628-maximum-product-of-three-numbers) |
 | [0731-my-calendar-ii](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0731-my-calendar-ii) |
 | [0904-fruit-into-baskets](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0904-fruit-into-baskets) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0435-non-overlapping-intervals) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0628-maximum-product-of-three-numbers) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0435-non-overlapping-intervals) |
 | [0670-maximum-swap](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0670-maximum-swap) |
 | [1247-minimum-swaps-to-make-strings-equal](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/1247-minimum-swaps-to-make-strings-equal) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -192,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0435-non-overlapping-intervals) |
 ## Stack
 |  |
 | ------- |
