@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2206-divide-array-into-equal-pairs) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2449-minimum-number-of-operations-to-make-arrays-similar](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2449-minimum-number-of-operations-to-make-arrays-similar) |
 | [2963-count-the-number-of-good-partitions](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2963-count-the-number-of-good-partitions) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0628-maximum-product-of-three-numbers) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2449-minimum-number-of-operations-to-make-arrays-similar](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2449-minimum-number-of-operations-to-make-arrays-similar) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/3536-maximum-product-of-two-digits) |
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Counting Sort
 |  |
 | ------- |
@@ -175,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0670-maximum-swap](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0670-maximum-swap) |
 | [1247-minimum-swaps-to-make-strings-equal](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/1247-minimum-swaps-to-make-strings-equal) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2449-minimum-number-of-operations-to-make-arrays-similar](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2449-minimum-number-of-operations-to-make-arrays-similar) |
 ## Design
 |  |
@@ -186,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0731-my-calendar-ii](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0731-my-calendar-ii) |
 | [0930-binary-subarrays-with-sum](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0930-binary-subarrays-with-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/1248-count-number-of-nice-subarrays) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Ordered Set
 |  |
 | ------- |
@@ -194,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0042-trapping-rain-water) |
+| [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Dynamic Programming
 |  |
 | ------- |
