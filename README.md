@@ -210,4 +210,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0278-first-bad-version) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
