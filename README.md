@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0278-first-bad-version) |
 | [0731-my-calendar-ii](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0731-my-calendar-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/3501-maximize-active-section-with-trade-ii) |
@@ -205,4 +206,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0042-trapping-rain-water) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Kirti-Sharma11/leetcode-solutions-cpp/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
